@@ -1,0 +1,18 @@
+week0_explore/explore_architecture/01_plain_agent/CLAUDE.md
+  h_baa31403498e0f 1-12
+week0_explore/CHALLENGES.md
+  h_baa31403498e0f 1-4
+docs/explore_architectures.md
+  h_baa31403498e0f 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "7fa3b168a9d5e7d81e7746451caf7866d7bb684f",
+  "prompts": {},
+  "humans": {
+    "h_baa31403498e0f": {
+      "author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    }
+  }
+}
