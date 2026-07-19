@@ -1,0 +1,4 @@
+scripts/.session/
+scripts/.session-*/
+.venv/
+__pycache__/
