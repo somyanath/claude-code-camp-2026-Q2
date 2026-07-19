@@ -1,0 +1,92 @@
+week0_explore/explore_architecture/03b_subagent_sdk/.gitignore
+  s_d5d6fd502e6283::t_eb264fc5fc6124 1-2
+  s_34603fbc4ce871::t_94381af64a75b7 3-4
+week0_explore/explore_architecture/03b_subagent_sdk/data/player.md
+  s_d5d6fd502e6283::t_eb264fc5fc6124 1-14
+week0_explore/explore_architecture/03b_subagent_sdk/PLAN.md
+  s_34603fbc4ce871::t_53fcf694dea19f 1-70
+week0_explore/explore_architecture/03b_subagent_sdk/data/world.md
+  s_d5d6fd502e6283::t_eb264fc5fc6124 1-31
+week0_explore/explore_architecture/03b_subagent_sdk/pyproject.toml
+  s_34603fbc4ce871::t_f27cbe65af58fd 1-5
+  s_34603fbc4ce871::t_d616a24e04faa5 6-9
+week0_explore/explore_architecture/03b_subagent_sdk/scripts/mud.py
+  s_d5d6fd502e6283::t_eb264fc5fc6124 1-257
+week0_explore/explore_architecture/03b_subagent_sdk/.python-version
+  s_34603fbc4ce871::t_f27cbe65af58fd 1
+week0_explore/explore_architecture/03b_subagent_sdk/main.py
+  s_34603fbc4ce871::t_e0092a0ce737d1 17
+  s_34603fbc4ce871::t_32577180515ab4 36-43
+  s_34603fbc4ce871::t_705f26488a4804 1-2,4-6,8-16,18,22-35,44-180,187-188,190-196,199-202,210-214,227,231-232,234
+  s_34603fbc4ce871::t_00ef961cdde5e6 19-21
+  s_34603fbc4ce871::t_02f6c51b1302cf 181-186,189,197-198
+  s_34603fbc4ce871::t_900ac3eadbedf0 204
+  s_34603fbc4ce871::t_afad98c0d1cf4a 215-226,228-230
+  s_34603fbc4ce871::t_aba56c21656db5 203,205-209
+  s_34603fbc4ce871::t_f27cbe65af58fd 3,7,233
+week0_explore/explore_architecture/03a_subagent_sdk/scripts/mud.py
+  s_a335d5679df3bc::t_ee5a2816dd508c 1-257
+week0_explore/explore_architecture/03b_subagent_sdk/uv.lock
+  s_34603fbc4ce871::t_c72f2865f33ba4 1-639
+week0_explore/explore_architecture/03a_subagent_sdk/.claude/agents/play-mud.md
+  s_d5d6fd502e6283::t_6002aa08272169 1-114
+week0_explore/explore_architecture/03a_subagent_sdk/.gitignore
+  s_d5d6fd502e6283::t_b63ecca22d3971 1-2
+week0_explore/explore_architecture/03a_subagent_sdk/data/player.md
+  s_f6616ebd6f1a45::t_8a89ce49584ed4 1-14
+week0_explore/explore_architecture/03a_subagent_sdk/data/world.md
+  s_4dd11f9cfeea82::t_c7219a7395ac1b 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "cc17d3ad572024b053e808c3e357fda60a31c6b0",
+  "prompts": {},
+  "humans": {
+    "h_baa31403498e0f": {
+      "author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_34603fbc4ce871": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9dda8e37-4c06-4e91-b665-6b230631481d",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    },
+    "s_4dd11f9cfeea82": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a9cbd195c21eb8bfa",
+        "model": "unknown"
+      },
+      "human_author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    },
+    "s_a335d5679df3bc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13719891-a3f8-4981-aad3-40aa0e37e7b9",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    },
+    "s_d5d6fd502e6283": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e1d8375-e577-44be-8490-0456b76b5529",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    },
+    "s_f6616ebd6f1a45": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87feb1a5-a74d-4da7-b073-d8769d2f2771",
+        "model": "unknown"
+      },
+      "human_author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    }
+  }
+}
