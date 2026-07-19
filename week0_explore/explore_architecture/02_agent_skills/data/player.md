@@ -1,0 +1,13 @@
+# Player Memory
+
+## Goal
+- [x] Defeat the massive Minotaur in the newbie zone north of Midgaard — DONE 2026-07-19, killed in "A Brighter Hallway" at level 3->4, looted its horns and hide
+
+## Last Known Status
+- Level: 4 (Dummy the Fighter)
+- Location: A Brighter Hallway (newbie zone, north of Midgaard)
+- HP/Mana/Move caps: 31(60)H/100(100)M/89(90)V
+- Gold: 640, exp 10234
+
+## Session Log
+- 2026-07-19 — GOAL ACHIEVED: defeated the massive Minotaur. Logged in fresh, level 1, 93 exp. Died once to a cityguard intervening while fighting a fido in The Common Square (lost exp: 93 -> 50); lesson: never fight in guarded city rooms. Found the actual "Entrance To The Newbie Zone" north of the city (via Temple -> altar -> countryside path -> Great Field -> strange structure to the east) — no guards, safe practice mobs of escalating value ("creepy crawler" ~34xp, "newbie monster"/"annoying newbie" ~150xp, "Newbie Guard" ~300-375xp, uniquely-named "newbie"s in A Narrow Passage worth 150-670xp each). The Minotaur WANDERS across several connected rooms (Alchemist's Room, Another Corner, A Brighter Hallway, The End Of The Passage) rather than staying put. First attempt (level 1, 20 max HP, Alchemist's Room): got to 14/20 HP but a "zombiefied newbie" add joined and forced a flee at 12/20 HP — that add is specific to the Alchemist's Room. Ground to level 3 (47 max HP). Died once more to a "smart newbie" in The North Stairs — a reused-name mob that's actually as dangerous as the dragon (hit 6-10/round vs 0-3 for normal newbies), dropped me from full HP to dead in ~8 rounds, lost all gear (death strips everything) and gold/exp. Recovered via the Donation Room (auto-equips a naked character for free, see [[world.md]]) and retrieved ~300 gold + old gear from my own corpse before NPCs looted it. **Key lessons banked: (1) always `consider` unfamiliar-named mobs, reused names aren't a difficulty signal; (2) flee at the first sign of heavy per-round damage, don't wait for HP to get low.** Second Minotaur attempt (level 3, 47 max HP, Another Corner, no add): ~50 rounds, dropped to 21/47 HP (45%) with no visible wound progress on the Minotaur, fled. Went back and, on a whim, killed the "zombiefied newbie" add solo when found alone in the Alchemist's Room (609 exp) — this removed the add threat entirely for future Minotaur fights. Third attempt (level 3, 47 max HP, found Minotaur in The End Of The Passage, it wandered into A Brighter Hallway where the fight actually happened): no add this time, HP regen kept pace with damage, stayed in the 70-89% HP range for ~15 rounds, then landed the killing blow — **2529 exp, level up to 4 (60 max HP), looted the horns and smelly hide of the Minotaur as trophies.** Goal complete.
