@@ -1,0 +1,14 @@
+docs/journal/0_preweek.md
+  h_baa31403498e0f 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "ec2b76df96fcdfa13daf9cede20a33a0b85604da",
+  "prompts": {},
+  "humans": {
+    "h_baa31403498e0f": {
+      "author": "Somyanath_Mohanty <mohantysomyanath@gmail.com>"
+    }
+  }
+}
